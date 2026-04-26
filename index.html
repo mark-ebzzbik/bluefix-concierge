@@ -1,0 +1,2307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BlueFix Concierge | Luxury Off-Grid Motorhome Concierge UK</title>
+<meta name="description" content="BlueFix Concierge transforms your motorhome into a fully self-sufficient luxury retreat. Off-grid air conditioning, electric cooking, entertainment and total freedom across the UK. No campsite required.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --charcoal: #1a1c1e;
+    --charcoal-mid: #252729;
+    --charcoal-light: #2e3033;
+    --gold: #c9a84c;
+    --gold-light: #e0c070;
+    --gold-pale: #f5e8c0;
+    --earth: #4a3f35;
+    --green: #2d3d2f;
+    --green-mid: #3d5140;
+    --cream: #f8f4ed;
+    --cream-dark: #ede6d6;
+    --white: #ffffff;
+    --text-light: #b8b0a4;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; font-size: 16px; }
+
+  body {
+    background: var(--charcoal);
+    color: var(--cream);
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* ─── TYPOGRAPHY ─── */
+  .serif { font-family: 'Cormorant Garamond', serif; }
+  h1, h2, h3, h4 { font-family: 'Cormorant Garamond', serif; font-weight: 400; line-height: 1.15; }
+  h1 { font-size: clamp(2.8rem, 6vw, 5.5rem); }
+  h2 { font-size: clamp(2rem, 4vw, 3.5rem); }
+  h3 { font-size: clamp(1.4rem, 2.5vw, 2rem); }
+  p { font-size: clamp(0.9rem, 1.1vw, 1.05rem); font-weight: 300; }
+
+  .gold { color: var(--gold); }
+  .italic { font-style: italic; }
+
+  /* ─── NAVIGATION ─── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    padding: 0 4vw;
+    height: 74px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: background 0.4s ease, box-shadow 0.4s ease;
+  }
+
+  nav.scrolled {
+    background: rgba(26, 28, 30, 0.97);
+    box-shadow: 0 1px 0 rgba(201, 168, 76, 0.2);
+  }
+
+  .nav-logo {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+    text-decoration: none;
+  }
+  .nav-logo-main {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--cream);
+    letter-spacing: 0.08em;
+  }
+  .nav-logo-sub {
+    font-size: 0.6rem;
+    font-weight: 400;
+    letter-spacing: 0.25em;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-top: 2px;
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2.2rem;
+    list-style: none;
+  }
+  .nav-links a {
+    color: var(--cream);
+    text-decoration: none;
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    opacity: 0.85;
+    transition: opacity 0.2s, color 0.2s;
+  }
+  .nav-links a:hover { opacity: 1; color: var(--gold); }
+
+  .btn-enquire-nav {
+    background: var(--gold);
+    color: var(--charcoal) !important;
+    padding: 0.55rem 1.4rem;
+    font-size: 0.7rem !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.15s;
+    opacity: 1 !important;
+  }
+  .btn-enquire-nav:hover {
+    background: var(--gold-light) !important;
+    transform: translateY(-1px);
+  }
+
+  /* ─── HERO ─── */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+  }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(135deg, rgba(26,28,30,0.75) 0%, rgba(26,28,30,0.3) 50%, rgba(45,61,47,0.5) 100%),
+      url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="1" height="1"><rect fill="%231a2015"/></svg>');
+    background-size: cover;
+    background-position: center;
+  }
+
+  /* Cinematic landscape SVG */
+  .hero-landscape {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 0 8vw;
+    max-width: 800px;
+    padding-top: 74px;
+  }
+
+  .hero-eyebrow {
+    font-size: 0.7rem;
+    font-weight: 400;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  .hero-eyebrow::before {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 1px;
+    background: var(--gold);
+  }
+
+  .hero h1 {
+    font-style: italic;
+    color: var(--cream);
+    margin-bottom: 1.5rem;
+  }
+  .hero h1 em {
+    font-style: normal;
+    color: var(--gold);
+  }
+
+  .hero-sub {
+    font-size: clamp(0.95rem, 1.3vw, 1.1rem);
+    color: rgba(248,244,237,0.8);
+    max-width: 560px;
+    margin-bottom: 2.5rem;
+    font-weight: 300;
+    line-height: 1.8;
+  }
+
+  .hero-ctas {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 3rem;
+  }
+
+  .btn-primary {
+    background: var(--gold);
+    color: var(--charcoal);
+    padding: 0.9rem 2.2rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+    display: inline-block;
+  }
+  .btn-primary:hover {
+    background: var(--gold-light);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(201,168,76,0.3);
+  }
+
+  .btn-ghost {
+    color: var(--cream);
+    border: 1px solid rgba(248,244,237,0.4);
+    padding: 0.9rem 2.2rem;
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: border-color 0.2s, color 0.2s, transform 0.15s;
+    display: inline-block;
+  }
+  .btn-ghost:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+    transform: translateY(-2px);
+  }
+
+  .hero-trust {
+    font-size: 0.7rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: rgba(201,168,76,0.7);
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+  }
+  .hero-trust::before {
+    content: '';
+    display: block;
+    width: 28px;
+    height: 1px;
+    background: rgba(201,168,76,0.5);
+  }
+
+  .hero-scroll {
+    position: absolute;
+    bottom: 2.5rem;
+    right: 8vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    z-index: 2;
+  }
+  .hero-scroll span {
+    font-size: 0.6rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: rgba(201,168,76,0.6);
+    writing-mode: vertical-rl;
+  }
+  .hero-scroll-line {
+    width: 1px;
+    height: 50px;
+    background: linear-gradient(to bottom, rgba(201,168,76,0.6), transparent);
+    animation: scrollPulse 2s ease infinite;
+  }
+  @keyframes scrollPulse {
+    0%, 100% { opacity: 1; transform: scaleY(1); }
+    50% { opacity: 0.4; transform: scaleY(0.6); }
+  }
+
+  /* ─── SECTIONS ─── */
+  section { padding: 7rem 8vw; }
+
+  .section-label {
+    font-size: 0.65rem;
+    font-weight: 400;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  .section-label::before {
+    content: '';
+    display: block;
+    width: 30px;
+    height: 1px;
+    background: var(--gold);
+  }
+
+  .divider {
+    width: 60px;
+    height: 1px;
+    background: var(--gold);
+    margin: 2rem 0;
+  }
+
+  /* ─── CONCEPT SECTION ─── */
+  .concept {
+    background: var(--charcoal-mid);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: center;
+  }
+
+  .concept-text h2 {
+    margin-bottom: 2rem;
+  }
+
+  .concept-text p {
+    color: var(--text-light);
+    margin-bottom: 1.2rem;
+    line-height: 1.9;
+  }
+
+  .concept-text .highlight {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.1rem, 1.8vw, 1.4rem);
+    font-style: italic;
+    color: var(--gold-pale);
+    border-left: 2px solid var(--gold);
+    padding-left: 1.5rem;
+    margin: 2rem 0;
+    line-height: 1.6;
+  }
+
+  .concept-visual {
+    position: relative;
+  }
+
+  .concept-img-frame {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .concept-img-frame::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: 1px solid rgba(201,168,76,0.2);
+    transform: translate(12px, 12px);
+    pointer-events: none;
+  }
+
+  /* ─── AMENITIES ─── */
+  .amenities {
+    background: var(--charcoal);
+  }
+
+  .amenities-header {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 4rem;
+  }
+
+  .amenities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5px;
+    background: rgba(201,168,76,0.12);
+    border: 1px solid rgba(201,168,76,0.12);
+  }
+
+  .amenity-card {
+    background: var(--charcoal-mid);
+    padding: 2.5rem 2rem;
+    transition: background 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+  .amenity-card::before {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0;
+    width: 100%; height: 2px;
+    background: var(--gold);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+  }
+  .amenity-card:hover { background: var(--charcoal-light); }
+  .amenity-card:hover::before { transform: scaleX(1); }
+
+  .amenity-icon {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 1.2rem;
+    color: var(--gold);
+  }
+
+  .amenity-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.6rem;
+    color: var(--cream);
+  }
+
+  .amenity-card p {
+    color: var(--text-light);
+    font-size: 0.9rem;
+    line-height: 1.75;
+  }
+
+  /* ─── DESTINATIONS ─── */
+  .destinations {
+    background: var(--green);
+    position: relative;
+    overflow: hidden;
+  }
+  .destinations::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 70% 50%, rgba(201,168,76,0.05) 0%, transparent 60%);
+    pointer-events: none;
+  }
+
+  .destinations-header {
+    margin-bottom: 3.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  .dest-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+  }
+
+  .dest-card {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+  }
+
+  .dest-card-img {
+    width: 100%;
+    aspect-ratio: 3/4;
+    display: block;
+    position: relative;
+  }
+
+  .dest-card-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(26,28,30,0.92) 0%, rgba(26,28,30,0.3) 50%, transparent 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 1.5rem;
+    transition: background 0.3s;
+  }
+  .dest-card:hover .dest-card-overlay {
+    background: linear-gradient(to top, rgba(26,28,30,0.96) 0%, rgba(26,28,30,0.5) 60%, rgba(26,28,30,0.2) 100%);
+  }
+
+  .dest-card h3 {
+    font-size: 1.4rem;
+    color: var(--cream);
+    margin-bottom: 0.4rem;
+  }
+  .dest-card p {
+    font-size: 0.8rem;
+    color: var(--text-light);
+    line-height: 1.5;
+    transform: translateY(4px);
+    opacity: 0.8;
+    transition: opacity 0.3s, transform 0.3s;
+  }
+  .dest-card:hover p { opacity: 1; transform: translateY(0); }
+
+  .dest-tag {
+    display: inline-block;
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+  }
+
+  /* ─── HOW IT WORKS ─── */
+  .how {
+    background: var(--charcoal-mid);
+  }
+
+  .how-header {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 4.5rem;
+  }
+
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    position: relative;
+  }
+
+  .steps::before {
+    content: '';
+    position: absolute;
+    top: 26px;
+    left: calc(12.5% + 0px);
+    right: calc(12.5% + 0px);
+    height: 1px;
+    background: linear-gradient(to right, var(--gold) 0%, rgba(201,168,76,0.2) 100%);
+  }
+
+  .step {
+    padding: 0 1.5rem;
+    position: relative;
+  }
+
+  .step-number {
+    width: 52px;
+    height: 52px;
+    border: 1px solid var(--gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    background: var(--charcoal-mid);
+    position: relative;
+    z-index: 1;
+  }
+
+  .step h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.7rem;
+    color: var(--cream);
+  }
+
+  .step p {
+    color: var(--text-light);
+    font-size: 0.88rem;
+    line-height: 1.75;
+  }
+
+  /* ─── TESTIMONIALS ─── */
+  .testimonials {
+    background: var(--charcoal);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .testimonials::before {
+    content: '"';
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28rem;
+    color: rgba(201,168,76,0.04);
+    position: absolute;
+    top: -6rem;
+    left: -2rem;
+    line-height: 1;
+    pointer-events: none;
+  }
+
+  .testimonials-header {
+    text-align: center;
+    margin-bottom: 3.5rem;
+  }
+
+  .testi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .testi-card {
+    background: var(--charcoal-mid);
+    padding: 2.5rem;
+    border-top: 2px solid rgba(201,168,76,0.3);
+    position: relative;
+  }
+
+  .testi-stars {
+    color: var(--gold);
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+    margin-bottom: 1.2rem;
+  }
+
+  .testi-card blockquote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+    font-style: italic;
+    color: var(--cream-dark);
+    line-height: 1.65;
+    margin-bottom: 1.5rem;
+  }
+
+  .testi-name {
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .testi-context {
+    font-size: 0.75rem;
+    color: var(--text-light);
+    margin-top: 0.2rem;
+  }
+
+  /* ─── CTA BLOCK ─── */
+  .cta-block {
+    background: var(--earth);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cta-block::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 50% 100%, rgba(201,168,76,0.15) 0%, transparent 60%);
+    pointer-events: none;
+  }
+
+  .cta-block h2 {
+    max-width: 700px;
+    margin: 0 auto 1.5rem;
+    color: var(--cream);
+  }
+
+  .cta-block p {
+    max-width: 500px;
+    margin: 0 auto 2.5rem;
+    color: rgba(248,244,237,0.75);
+  }
+
+  .cta-buttons {
+    display: flex;
+    gap: 1.2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+  }
+
+  .btn-primary-light {
+    background: var(--cream);
+    color: var(--earth) !important;
+    padding: 0.9rem 2.2rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.15s;
+    display: inline-block;
+  }
+  .btn-primary-light:hover {
+    background: var(--gold-pale);
+    transform: translateY(-2px);
+  }
+
+  .cta-contact {
+    font-size: 0.85rem;
+    color: rgba(248,244,237,0.6);
+    letter-spacing: 0.05em;
+  }
+  .cta-contact a {
+    color: var(--gold-light);
+    text-decoration: none;
+  }
+  .cta-contact a:hover { text-decoration: underline; }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: var(--charcoal);
+    padding: 4rem 8vw 2rem;
+    border-top: 1px solid rgba(201,168,76,0.15);
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 3rem;
+  }
+
+  .footer-brand p {
+    color: var(--text-light);
+    font-size: 0.85rem;
+    margin-top: 1rem;
+    max-width: 280px;
+    line-height: 1.8;
+  }
+
+  .footer-col h4 {
+    font-family: 'Jost', sans-serif;
+    font-size: 0.65rem;
+    font-weight: 500;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.2rem;
+  }
+
+  .footer-col ul { list-style: none; }
+  .footer-col ul li { margin-bottom: 0.5rem; }
+  .footer-col ul li a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: color 0.2s;
+  }
+  .footer-col ul li a:hover { color: var(--cream); }
+
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.06);
+    padding-top: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .footer-bottom p {
+    font-size: 0.75rem;
+    color: rgba(184,176,164,0.5);
+  }
+
+  /* ─── CONTACT PAGE ─── */
+  .contact-section {
+    background: var(--charcoal-mid);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: start;
+  }
+
+  .contact-info h2 { margin-bottom: 1.5rem; }
+  .contact-info p { color: var(--text-light); margin-bottom: 2rem; line-height: 1.9; }
+
+  .contact-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .contact-detail-item {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+
+  .contact-detail-icon {
+    width: 20px;
+    color: var(--gold);
+    margin-top: 2px;
+    flex-shrink: 0;
+  }
+
+  .contact-detail-item div { flex: 1; }
+  .contact-detail-item strong {
+    display: block;
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 400;
+    margin-bottom: 0.2rem;
+  }
+  .contact-detail-item span {
+    font-size: 0.95rem;
+    color: var(--cream);
+  }
+
+  /* Form */
+  .enquiry-form {
+    background: var(--charcoal);
+    padding: 2.5rem;
+    border: 1px solid rgba(201,168,76,0.12);
+  }
+
+  .form-group {
+    margin-bottom: 1.4rem;
+  }
+
+  .form-group label {
+    display: block;
+    font-size: 0.65rem;
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+  }
+
+  .form-group input,
+  .form-group textarea,
+  .form-group select {
+    width: 100%;
+    background: var(--charcoal-mid);
+    border: 1px solid rgba(201,168,76,0.15);
+    color: var(--cream);
+    padding: 0.8rem 1rem;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 300;
+    outline: none;
+    transition: border-color 0.2s;
+    appearance: none;
+  }
+  .form-group input:focus,
+  .form-group textarea:focus,
+  .form-group select:focus {
+    border-color: var(--gold);
+  }
+  .form-group textarea { resize: vertical; min-height: 120px; }
+  .form-group select option { background: var(--charcoal-mid); }
+
+  .form-submit {
+    width: 100%;
+    background: var(--gold);
+    color: var(--charcoal);
+    border: none;
+    padding: 1rem 2rem;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+  }
+  .form-submit:hover {
+    background: var(--gold-light);
+    transform: translateY(-1px);
+  }
+
+  .form-success {
+    display: none;
+    text-align: center;
+    padding: 2rem;
+  }
+  .form-success.show { display: block; }
+  .form-success h3 { color: var(--gold); margin-bottom: 0.8rem; }
+  .form-success p { color: var(--text-light); font-size: 0.9rem; }
+
+  /* ─── PAGE SYSTEM ─── */
+  .page { display: none; }
+  .page.active { display: block; }
+
+  /* ─── SVG LANDSCAPES ─── */
+  .landscape-hero {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+  }
+
+  /* Interior/destination placeholder visuals */
+  .visual-box {
+    width: 100%;
+    aspect-ratio: 4/3;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    padding: 1.5rem;
+    position: relative;
+    overflow: hidden;
+    font-size: 0.7rem;
+    font-style: italic;
+    color: rgba(248,244,237,0.4);
+    letter-spacing: 0.05em;
+  }
+
+  /* ─── INNER PAGE HERO ─── */
+  .page-hero {
+    height: 45vh;
+    min-height: 320px;
+    display: flex;
+    align-items: flex-end;
+    padding: 4rem 8vw;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .page-hero-bg {
+    position: absolute;
+    inset: 0;
+  }
+
+  .page-hero-content {
+    position: relative;
+    z-index: 2;
+  }
+
+  .page-hero h1 { color: var(--cream); margin-bottom: 0.5rem; }
+  .page-hero .subtitle {
+    color: rgba(201,168,76,0.8);
+    font-size: 0.8rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+
+  /* About */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: start;
+  }
+
+  .about-grid h2 { margin-bottom: 1.5rem; }
+  .about-grid p { color: var(--text-light); margin-bottom: 1.2rem; line-height: 1.9; }
+
+  .about-values {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+  }
+
+  .value-item {
+    display: flex;
+    gap: 1.2rem;
+    align-items: flex-start;
+  }
+
+  .value-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    color: rgba(201,168,76,0.3);
+    line-height: 1;
+    min-width: 2rem;
+  }
+
+  .value-item h4 { font-family: 'Jost', sans-serif; font-weight: 500; font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--cream); margin-bottom: 0.3rem; }
+  .value-item p { color: var(--text-light); font-size: 0.85rem; margin: 0; }
+
+  /* What's Included full page */
+  .included-intro {
+    max-width: 650px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .included-intro h2 { margin-bottom: 1.2rem; }
+  .included-intro p { color: var(--text-light); }
+
+  .included-features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin-top: 4rem;
+  }
+
+  .feature-block {
+    padding: 2.5rem;
+    border: 1px solid rgba(201,168,76,0.12);
+    background: var(--charcoal-mid);
+    position: relative;
+    overflow: hidden;
+    transition: border-color 0.3s;
+  }
+  .feature-block:hover { border-color: rgba(201,168,76,0.4); }
+
+  .feature-block::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 3px; height: 100%;
+    background: var(--gold);
+    transform: scaleY(0);
+    transform-origin: top;
+    transition: transform 0.3s ease;
+  }
+  .feature-block:hover::before { transform: scaleY(1); }
+
+  .feature-block h3 { font-size: 1.4rem; margin-bottom: 0.8rem; }
+  .feature-block p { color: var(--text-light); font-size: 0.9rem; line-height: 1.8; }
+  .feature-detail {
+    margin-top: 1rem;
+    font-size: 0.8rem;
+    color: rgba(201,168,76,0.7);
+    letter-spacing: 0.05em;
+  }
+
+  /* Destinations full page */
+  .dest-full-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin-top: 3rem;
+  }
+
+  .dest-full-card {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+  }
+
+  .dest-full-card .visual-box { aspect-ratio: 16/9; }
+
+  .dest-full-info {
+    background: var(--charcoal-mid);
+    padding: 1.5rem 2rem;
+    border-bottom: 1px solid rgba(201,168,76,0.15);
+  }
+  .dest-full-info h3 { margin-bottom: 0.5rem; }
+  .dest-full-info p { color: var(--text-light); font-size: 0.88rem; }
+
+  /* How It Works full page */
+  .how-full {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .step-full {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    gap: 2rem;
+    margin-bottom: 3rem;
+    align-items: start;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+  }
+  .step-full:last-child { border-bottom: none; }
+
+  .step-full-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 4rem;
+    color: rgba(201,168,76,0.2);
+    line-height: 1;
+    text-align: center;
+  }
+
+  .step-full-content h3 { margin-bottom: 0.8rem; }
+  .step-full-content p { color: var(--text-light); line-height: 1.9; }
+
+  /* Mobile nav */
+  .mobile-menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--cream);
+    cursor: pointer;
+    padding: 4px;
+  }
+
+  .mobile-nav {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: var(--charcoal);
+    z-index: 99;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+  }
+  .mobile-nav.open { display: flex; }
+  .mobile-nav a {
+    color: var(--cream);
+    text-decoration: none;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+  }
+  .mobile-nav a:hover { color: var(--gold); }
+
+  @media (max-width: 900px) {
+    .nav-links { display: none; }
+    .mobile-menu-btn { display: block; }
+    .concept { grid-template-columns: 1fr; gap: 3rem; }
+    .amenities-grid { grid-template-columns: repeat(2, 1fr); }
+    .dest-grid { grid-template-columns: repeat(2, 1fr); }
+    .steps { grid-template-columns: repeat(2, 1fr); gap: 2rem; }
+    .steps::before { display: none; }
+    .testi-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .contact-section { grid-template-columns: 1fr; }
+    .about-grid { grid-template-columns: 1fr; }
+    .included-features { grid-template-columns: 1fr; }
+    .dest-full-grid { grid-template-columns: 1fr; }
+    section { padding: 4.5rem 6vw; }
+  }
+
+  @media (max-width: 600px) {
+    .amenities-grid { grid-template-columns: 1fr; }
+    .dest-grid { grid-template-columns: 1fr; }
+    .steps { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .hero-ctas { flex-direction: column; align-items: flex-start; }
+  }
+
+  /* Fade in */
+  .fade-up {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
+</head>
+<body>
+
+<!-- ─── NAV ─── -->
+<nav id="mainNav">
+  <a href="#" class="nav-logo" onclick="showPage('home')">
+    <span class="nav-logo-main">BlueFix Concierge</span>
+    <span class="nav-logo-sub">Luxury Motorhome</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#" onclick="showPage('home')">Home</a></li>
+    <li><a href="#" onclick="showPage('experience')">The Experience</a></li>
+    <li><a href="#" onclick="showPage('included')">What's Included</a></li>
+    <li><a href="#" onclick="showPage('destinations')">Destinations</a></li>
+    <li><a href="#" onclick="showPage('how')">How It Works</a></li>
+    <li><a href="#" onclick="showPage('about')">About Us</a></li>
+    <li><a href="#" class="btn-enquire-nav" onclick="showPage('contact')">Enquire Now</a></li>
+  </ul>
+  <button class="mobile-menu-btn" onclick="toggleMobileNav()" aria-label="Menu">
+    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+      <path d="M4 6h16M4 12h16M4 18h16"/>
+    </svg>
+  </button>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <button onclick="toggleMobileNav()" style="position:absolute;top:2rem;right:2rem;background:none;border:none;color:var(--cream);cursor:pointer;">
+    <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+  </button>
+  <a href="#" onclick="showPage('home');toggleMobileNav()">Home</a>
+  <a href="#" onclick="showPage('experience');toggleMobileNav()">The Experience</a>
+  <a href="#" onclick="showPage('included');toggleMobileNav()">What's Included</a>
+  <a href="#" onclick="showPage('destinations');toggleMobileNav()">Destinations</a>
+  <a href="#" onclick="showPage('how');toggleMobileNav()">How It Works</a>
+  <a href="#" onclick="showPage('about');toggleMobileNav()">About Us</a>
+  <a href="#" onclick="showPage('contact');toggleMobileNav()" style="color:var(--gold)">Enquire Now</a>
+</div>
+
+<!-- ══════════════════════════════════════ -->
+<!-- HOME PAGE                              -->
+<!-- ══════════════════════════════════════ -->
+<div class="page active" id="page-home">
+
+  <!-- HERO -->
+  <section class="hero" style="padding:0;">
+    <!-- Cinematic landscape SVG -->
+    <svg class="landscape-hero" viewBox="0 0 1400 800" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#0d1a0f"/>
+          <stop offset="40%" stop-color="#1a2e1c"/>
+          <stop offset="70%" stop-color="#2d3d2f"/>
+          <stop offset="100%" stop-color="#1a1c1e"/>
+        </linearGradient>
+        <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#c9a84c" stop-opacity="0.6"/>
+          <stop offset="100%" stop-color="#c9a84c" stop-opacity="0"/>
+        </linearGradient>
+        <radialGradient id="sunGlow" cx="65%" cy="35%" r="30%">
+          <stop offset="0%" stop-color="#e8c04a" stop-opacity="0.5"/>
+          <stop offset="50%" stop-color="#c9a84c" stop-opacity="0.15"/>
+          <stop offset="100%" stop-color="#c9a84c" stop-opacity="0"/>
+        </radialGradient>
+        <filter id="blur1"><feGaussianBlur stdDeviation="2"/></filter>
+        <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#1a3020"/>
+          <stop offset="100%" stop-color="#0f1a12"/>
+        </linearGradient>
+        <linearGradient id="mtn" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#1e2d20"/>
+          <stop offset="100%" stop-color="#131a14"/>
+        </linearGradient>
+        <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#1a1c1e"/>
+          <stop offset="100%" stop-color="#0f1012"/>
+        </linearGradient>
+        <linearGradient id="motorhomeBody" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#e8e0d0"/>
+          <stop offset="100%" stop-color="#c8c0b0"/>
+        </linearGradient>
+        <linearGradient id="windowGlow" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#f5e8c0"/>
+          <stop offset="100%" stop-color="#c9a84c" stop-opacity="0.8"/>
+        </linearGradient>
+      </defs>
+      <!-- Sky -->
+      <rect width="1400" height="800" fill="url(#sky)"/>
+      <!-- Golden hour haze -->
+      <rect width="1400" height="800" fill="url(#sunGlow)"/>
+      <!-- Stars -->
+      <g fill="white" opacity="0.6">
+        <circle cx="80" cy="60" r="1"/>
+        <circle cx="200" cy="30" r="1.2"/>
+        <circle cx="320" cy="80" r="0.8"/>
+        <circle cx="450" cy="45" r="1"/>
+        <circle cx="600" cy="20" r="0.9"/>
+        <circle cx="750" cy="55" r="1.1"/>
+        <circle cx="900" cy="35" r="0.7"/>
+        <circle cx="1050" cy="70" r="1"/>
+        <circle cx="1200" cy="25" r="0.9"/>
+        <circle cx="1350" cy="60" r="1.2"/>
+        <circle cx="140" cy="120" r="0.8"/>
+        <circle cx="280" cy="100" r="1"/>
+        <circle cx="550" cy="110" r="0.7"/>
+        <circle cx="820" cy="90" r="0.9"/>
+        <circle cx="1100" cy="115" r="1"/>
+        <circle cx="1280" cy="100" r="0.8"/>
+      </g>
+      <!-- Distant mountains -->
+      <polygon points="0,450 200,220 400,380 550,200 700,320 800,250 950,350 1100,180 1250,300 1400,200 1400,500 0,500" fill="url(#mtn)" opacity="0.7"/>
+      <!-- Mid mountains -->
+      <polygon points="0,500 150,340 300,430 480,310 620,400 780,320 920,410 1080,280 1250,380 1400,300 1400,560 0,560" fill="#1a2d1c" opacity="0.9"/>
+      <!-- Loch / water -->
+      <ellipse cx="700" cy="570" rx="500" ry="60" fill="url(#water)"/>
+      <rect x="200" y="560" width="1000" height="40" fill="url(#water)"/>
+      <!-- Water reflections -->
+      <line x1="350" y1="560" x2="380" y2="590" stroke="rgba(201,168,76,0.15)" stroke-width="1"/>
+      <line x1="700" y1="558" x2="710" y2="595" stroke="rgba(201,168,76,0.2)" stroke-width="1.5"/>
+      <line x1="1050" y1="562" x2="1030" y2="590" stroke="rgba(201,168,76,0.12)" stroke-width="1"/>
+      <!-- Foreground ground -->
+      <rect x="0" y="580" width="1400" height="220" fill="url(#ground)"/>
+      <!-- Track/road -->
+      <path d="M 550 800 Q 620 640 680 600 Q 750 580 820 590 Q 870 600 900 800" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="2"/>
+      <!-- Motorhome body -->
+      <g transform="translate(580, 510)">
+        <!-- Main body -->
+        <rect x="0" y="20" width="220" height="80" rx="4" fill="url(#motorhomeBody)"/>
+        <!-- Cab section -->
+        <rect x="160" y="10" width="60" height="90" rx="4" fill="#ddd6c8"/>
+        <!-- Roof -->
+        <rect x="2" y="10" width="218" height="15" rx="2" fill="#d0c8b8"/>
+        <!-- Windows - warmly lit -->
+        <rect x="15" y="35" width="35" height="28" rx="2" fill="url(#windowGlow)" opacity="0.9"/>
+        <rect x="60" y="35" width="35" height="28" rx="2" fill="url(#windowGlow)" opacity="0.85"/>
+        <rect x="105" y="35" width="35" height="28" rx="2" fill="url(#windowGlow)" opacity="0.8"/>
+        <!-- Cab windscreen -->
+        <rect x="168" y="18" width="44" height="38" rx="2" fill="url(#windowGlow)" opacity="0.5"/>
+        <!-- Door -->
+        <rect x="148" y="40" width="22" height="55" rx="1" fill="#cfc8b8" stroke="#bbb4a8" stroke-width="0.5"/>
+        <!-- Wheels -->
+        <circle cx="45" cy="100" r="16" fill="#2a2a2a"/>
+        <circle cx="45" cy="100" r="10" fill="#3a3a3a"/>
+        <circle cx="45" cy="100" r="5" fill="#555"/>
+        <circle cx="175" cy="100" r="16" fill="#2a2a2a"/>
+        <circle cx="175" cy="100" r="10" fill="#3a3a3a"/>
+        <circle cx="175" cy="100" r="5" fill="#555"/>
+        <!-- Warm interior glow spill -->
+        <ellipse cx="110" cy="62" rx="90" ry="20" fill="#c9a84c" opacity="0.08" filter="url(#blur1)"/>
+      </g>
+      <!-- Foreground grass -->
+      <path d="M 0 620 Q 100 600 200 615 Q 400 595 600 610 Q 800 600 1000 615 Q 1200 600 1400 615 L 1400 800 L 0 800 Z" fill="#1a2015" opacity="0.8"/>
+      <!-- Overlay gradient for readability -->
+      <linearGradient id="readOverlay" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#0f1412" stop-opacity="0.75"/>
+        <stop offset="50%" stop-color="#0f1412" stop-opacity="0.2"/>
+        <stop offset="100%" stop-color="#0f1412" stop-opacity="0.1"/>
+      </linearGradient>
+      <rect width="1400" height="800" fill="url(#readOverlay)"/>
+    </svg>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">UK Luxury Motorhome Concierge</div>
+      <h1>Your hotel room.<br><em>Your road.</em><br>No compromise.</h1>
+      <p class="hero-sub">BlueFix Concierge transforms your motorhome into a fully self-sufficient luxury retreat — air conditioning, electric cooking, entertainment, and total off-grid freedom. No campsite. No hookup. Just you and the open road.</p>
+      <div class="hero-ctas">
+        <a href="#" class="btn-primary" onclick="showPage('contact')">Enquire Now</a>
+        <a href="#" class="btn-ghost" onclick="showPage('experience')">Discover the Experience</a>
+      </div>
+      <div class="hero-trust">Off-grid luxury, anywhere in the UK</div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="hero-scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- CONCEPT -->
+  <section class="concept">
+    <div class="concept-text fade-up">
+      <div class="section-label">The Concept</div>
+      <h2>Freedom, without<br>the compromise.</h2>
+      <div class="divider"></div>
+      <p>BlueFix Concierge prepares and manages your motorhome so it operates like a premium hotel suite. Fully self-contained, with no reliance on campsites or electrical hookups. Park up wherever you choose and live in genuine, uncompromising comfort.</p>
+      <div class="highlight">"Most motorhomes need a campsite. Yours doesn't."</div>
+      <p>We handle the technical. The wiring, the power management, the preparation, the planning. Every detail is taken care of before you set off, so the only thing you need to think about is where you want to wake up tomorrow.</p>
+      <p style="margin-bottom:0;">The Scottish Highlands. The Pembrokeshire Coast. A private lake in the Lake District. The freedom is yours. We handle the extraordinary.</p>
+    </div>
+    <div class="concept-visual fade-up">
+      <div class="concept-img-frame">
+        <svg viewBox="0 0 540 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
+          <defs>
+            <linearGradient id="intBg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#2a2218"/>
+              <stop offset="100%" stop-color="#1a1510"/>
+            </linearGradient>
+            <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#4a3520"/>
+              <stop offset="50%" stop-color="#5a4530"/>
+              <stop offset="100%" stop-color="#3a2515"/>
+            </linearGradient>
+            <linearGradient id="cushion" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#3a3530"/>
+              <stop offset="100%" stop-color="#2a2520"/>
+            </linearGradient>
+            <radialGradient id="lampGlow" cx="50%" cy="30%" r="50%">
+              <stop offset="0%" stop-color="#f5e8c0" stop-opacity="0.8"/>
+              <stop offset="60%" stop-color="#c9a84c" stop-opacity="0.3"/>
+              <stop offset="100%" stop-color="#c9a84c" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <!-- Interior bg -->
+          <rect width="540" height="400" fill="url(#intBg)"/>
+          <!-- Wall panels -->
+          <rect x="0" y="0" width="540" height="280" fill="#231e18" opacity="0.8"/>
+          <!-- Window with view -->
+          <rect x="60" y="40" width="180" height="110" rx="3" fill="#1a2d1c"/>
+          <!-- Mountain through window -->
+          <polygon points="60,150 120,80 180,120 240,60 240,150" fill="#1a2815"/>
+          <rect x="60" y="40" width="180" height="4" fill="rgba(201,168,76,0.4)"/>
+          <rect x="60" y="40" width="4" height="110" fill="rgba(201,168,76,0.4)"/>
+          <rect x="236" y="40" width="4" height="110" fill="rgba(201,168,76,0.4)"/>
+          <!-- Warm lamp glow -->
+          <ellipse cx="400" cy="80" rx="80" ry="80" fill="url(#lampGlow)"/>
+          <!-- Overhead light fitting -->
+          <rect x="380" y="0" width="40" height="8" rx="2" fill="#c9a84c" opacity="0.6"/>
+          <rect x="397" y="8" width="6" height="20" fill="#c9a84c" opacity="0.4"/>
+          <!-- Seating -->
+          <rect x="20" y="230" width="200" height="80" rx="4" fill="url(#cushion)"/>
+          <rect x="20" y="220" width="200" height="20" rx="3" fill="#4a4540"/>
+          <!-- Seat cushions -->
+          <rect x="30" y="235" width="85" height="65" rx="3" fill="#3d3830"/>
+          <rect x="125" y="235" width="85" height="65" rx="3" fill="#3d3830"/>
+          <!-- Table -->
+          <rect x="230" y="260" width="100" height="10" rx="2" fill="url(#wood)"/>
+          <rect x="270" y="270" width="20" height="40" fill="#3a2515"/>
+          <!-- Wine glass -->
+          <ellipse cx="260" cy="258" rx="12" ry="5" fill="rgba(180,80,40,0.6)"/>
+          <rect x="257" y="250" width="6" height="8" fill="rgba(255,255,255,0.1)"/>
+          <rect x="253" y="258" width="14" height="1" fill="rgba(255,255,255,0.2)"/>
+          <!-- TV on wall -->
+          <rect x="310" y="140" width="160" height="100" rx="3" fill="#0a0a0a"/>
+          <rect x="315" y="145" width="150" height="90" fill="#1a2d3a"/>
+          <!-- TV content suggestion -->
+          <rect x="315" y="145" width="150" height="90" fill="rgba(20,40,60,0.8)"/>
+          <ellipse cx="390" cy="190" rx="15" ry="20" fill="rgba(255,255,255,0.05)"/>
+          <polygon points="384,182 402,190 384,198" fill="rgba(255,255,255,0.3)"/>
+          <!-- Floor -->
+          <rect x="0" y="310" width="540" height="90" fill="#1a1510"/>
+          <!-- Floor detail -->
+          <line x1="0" y1="340" x2="540" y2="340" stroke="rgba(201,168,76,0.08)" stroke-width="1"/>
+          <line x1="0" y1="370" x2="540" y2="370" stroke="rgba(201,168,76,0.08)" stroke-width="1"/>
+          <!-- Overlay text -->
+          <text x="30" y="390" font-family="Georgia, serif" font-size="11" fill="rgba(248,244,237,0.35)" font-style="italic">Motorhome luxury interior — boutique hotel on wheels</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- AMENITIES -->
+  <section class="amenities">
+    <div class="amenities-header fade-up">
+      <div class="section-label" style="justify-content:center;">The Amenities</div>
+      <h2>Everything a hotel offers.<br>Anywhere you choose.</h2>
+    </div>
+    <div class="amenities-grid">
+      <div class="amenity-card fade-up">
+        <svg class="amenity-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M20 8 C14 8 8 14 8 20 C8 26 14 32 20 32 C26 32 32 26 32 20 C32 14 26 8 20 8"/>
+          <path d="M20 12 L20 20 L26 24"/>
+          <path d="M12 6 L14 10M28 6 L26 10M6 14 L10 16M34 14 L30 16"/>
+        </svg>
+        <h3>Climate Control</h3>
+        <p>Full air conditioning fitted and ready. Perfectly comfortable whatever the British weather has in mind. Warm in winter, cool in summer. Your retreat adapts to you.</p>
+      </div>
+      <div class="amenity-card fade-up">
+        <svg class="amenity-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="8" y="16" width="24" height="16" rx="2"/>
+          <path d="M14 16 L14 12 C14 10 16 8 20 8 C24 8 26 10 26 12 L26 16"/>
+          <circle cx="20" cy="24" r="3"/>
+          <path d="M12 32 L12 36M28 32 L28 36"/>
+        </svg>
+        <h3>Gourmet Kitchen</h3>
+        <p>Electric cooking throughout. No gas, no fuss, no searching for refills. Kettle, hob, and all the conveniences of home — ready the moment you park up.</p>
+      </div>
+      <div class="amenity-card fade-up">
+        <svg class="amenity-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="6" y="10" width="28" height="20" rx="2"/>
+          <path d="M14 30 L16 36M26 30 L24 36M12 36 L28 36"/>
+          <rect x="10" y="14" width="20" height="12" rx="1"/>
+          <circle cx="20" cy="20" r="2"/>
+        </svg>
+        <h3>Entertainment</h3>
+        <p>A quality TV and stereo system for evenings spent under the stars. Whether you want a film, music, or silence — the choice is yours.</p>
+      </div>
+      <div class="amenity-card fade-up">
+        <svg class="amenity-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="20" cy="20" r="12"/>
+          <path d="M20 8 L20 6M20 34 L20 32M8 20 L6 20M34 20 L32 20"/>
+          <path d="M14 14 L12 12M26 14 L28 12M14 26 L12 28M26 26 L28 28"/>
+          <circle cx="20" cy="20" r="4"/>
+        </svg>
+        <h3>Total Independence</h3>
+        <p>No hookup required. No campsite needed. Go wherever you choose, stay as long as you wish. Your motorhome is fully self-sufficient — off-grid luxury, delivered.</p>
+      </div>
+      <div class="amenity-card fade-up">
+        <svg class="amenity-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M20 6 L24 14 L34 15 L27 22 L29 32 L20 27 L11 32 L13 22 L6 15 L16 14 Z"/>
+        </svg>
+        <h3>Concierge Support</h3>
+        <p>We plan, prepare, and support your entire trip from first enquiry to return. A personal service that anticipates every detail, so nothing is left to chance.</p>
+      </div>
+      <div class="amenity-card fade-up">
+        <svg class="amenity-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M20 6 C12 6 6 12 6 20 C6 28 12 34 20 34 C28 34 34 28 34 20 C34 12 28 6 20 6"/>
+          <path d="M6 20 Q 13 16 20 20 Q 27 24 34 20"/>
+          <path d="M10 12 Q 17 22 20 20 Q 23 18 30 28"/>
+        </svg>
+        <h3>UK-Wide Service</h3>
+        <p>From the Scottish Highlands to the Cornish coast, from the North Coast 500 to the Pembrokeshire cliffs. Wherever your road leads, we make you ready for it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESTINATIONS -->
+  <section class="destinations">
+    <div class="destinations-header fade-up">
+      <div>
+        <div class="section-label">Inspiration</div>
+        <h2>Where will you wake up?</h2>
+      </div>
+      <a href="#" class="btn-ghost" onclick="showPage('destinations')">Explore Destinations</a>
+    </div>
+    <div class="dest-grid">
+      <!-- Scottish Highlands -->
+      <div class="dest-card fade-up">
+        <div class="dest-card-img">
+          <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;display:block;">
+            <defs>
+              <linearGradient id="hSky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#0d1a1f"/>
+                <stop offset="60%" stop-color="#1a2d35"/>
+                <stop offset="100%" stop-color="#1e3530"/>
+              </linearGradient>
+            </defs>
+            <rect width="300" height="400" fill="url(#hSky)"/>
+            <polygon points="0,250 80,120 160,200 220,100 300,180 300,300 0,300" fill="#1a2820"/>
+            <polygon points="0,270 60,180 120,230 200,160 300,220 300,350 0,350" fill="#152015"/>
+            <rect x="0" y="300" width="300" height="100" fill="#1a1c1e"/>
+            <ellipse cx="150" cy="310" rx="120" ry="25" fill="#1a2d25" opacity="0.7"/>
+            <text x="15" y="385" font-family="Georgia,serif" font-size="9" fill="rgba(248,244,237,0.3)" font-style="italic">Scottish Highlands at dusk</text>
+          </svg>
+        </div>
+        <div class="dest-card-overlay">
+          <span class="dest-tag">Scotland</span>
+          <h3>Scottish Highlands</h3>
+          <p>Wild, vast, and utterly untouched. Your private retreat at the edge of the world.</p>
+        </div>
+      </div>
+      <!-- Lake District -->
+      <div class="dest-card fade-up">
+        <div class="dest-card-img">
+          <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;display:block;">
+            <defs>
+              <linearGradient id="lSky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#1a1e2a"/>
+                <stop offset="60%" stop-color="#2d3545"/>
+                <stop offset="100%" stop-color="#1a2030"/>
+              </linearGradient>
+            </defs>
+            <rect width="300" height="400" fill="url(#lSky)"/>
+            <ellipse cx="150" cy="260" rx="140" ry="40" fill="#1a2535" opacity="0.9"/>
+            <polygon points="0,280 70,160 140,220 200,140 300,200 300,320 0,320" fill="#1e2830"/>
+            <rect x="0" y="290" width="300" height="110" fill="#1a1e28"/>
+            <line x1="100" y1="290" x2="120" y2="340" stroke="rgba(180,200,220,0.15)" stroke-width="1"/>
+            <line x1="150" y1="290" x2="150" y2="345" stroke="rgba(180,200,220,0.2)" stroke-width="1.5"/>
+            <text x="15" y="385" font-family="Georgia,serif" font-size="9" fill="rgba(248,244,237,0.3)" font-style="italic">Lake District, Cumbria</text>
+          </svg>
+        </div>
+        <div class="dest-card-overlay">
+          <span class="dest-tag">Cumbria</span>
+          <h3>Lake District</h3>
+          <p>Still water, fell views, and absolute peace. No neighbours. No noise. Just nature.</p>
+        </div>
+      </div>
+      <!-- Pembrokeshire -->
+      <div class="dest-card fade-up">
+        <div class="dest-card-img">
+          <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;display:block;">
+            <defs>
+              <linearGradient id="pSky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#0f1a1a"/>
+                <stop offset="50%" stop-color="#1a2d2a"/>
+                <stop offset="100%" stop-color="#1a2520"/>
+              </linearGradient>
+            </defs>
+            <rect width="300" height="400" fill="url(#pSky)"/>
+            <path d="M0,220 Q75,180 150,200 Q225,220 300,190 L300,280 Q225,260 150,270 Q75,280 0,260 Z" fill="#152520"/>
+            <path d="M0,200 Q50,160 100,170 Q130,175 160,165 Q200,155 240,175 Q270,185 300,170 L300,220 Q270,210 240,210 Q200,215 160,205 Q130,200 100,210 Q50,220 0,220 Z" fill="#1e3028"/>
+            <rect x="0" y="290" width="300" height="110" fill="#0f1e28"/>
+            <path d="M0,290 Q75,280 150,285 Q225,290 300,280 L300,300 Q225,300 150,295 Q75,300 0,300 Z" fill="#1a2d3a"/>
+            <text x="15" y="385" font-family="Georgia,serif" font-size="9" fill="rgba(248,244,237,0.3)" font-style="italic">Pembrokeshire Coast, Wales</text>
+          </svg>
+        </div>
+        <div class="dest-card-overlay">
+          <span class="dest-tag">Wales</span>
+          <h3>Pembrokeshire</h3>
+          <p>Wild coastline. Zero crowds. Your private clifftop retreat, ready when you are.</p>
+        </div>
+      </div>
+      <!-- North Coast 500 -->
+      <div class="dest-card fade-up">
+        <div class="dest-card-img">
+          <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;display:block;">
+            <defs>
+              <linearGradient id="nSky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#1a1020"/>
+                <stop offset="50%" stop-color="#2d1e35"/>
+                <stop offset="100%" stop-color="#2a1e2a"/>
+              </linearGradient>
+            </defs>
+            <rect width="300" height="400" fill="url(#nSky)"/>
+            <!-- Aurora suggestion -->
+            <path d="M0,100 Q100,60 200,90 Q250,105 300,80 L300,160 Q250,180 200,160 Q100,140 0,170 Z" fill="rgba(40,120,80,0.15)"/>
+            <path d="M0,80 Q80,50 160,70 Q220,85 300,60 L300,120 Q220,140 160,125 Q80,110 0,130 Z" fill="rgba(60,80,160,0.1)"/>
+            <polygon points="0,260 90,160 180,220 260,140 300,200 300,310 0,310" fill="#1e1e28"/>
+            <rect x="0" y="290" width="300" height="110" fill="#1a1c1e"/>
+            <!-- Road suggestion -->
+            <path d="M100,400 Q130,340 150,320 Q170,300 200,310 Q220,315 240,400" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="2"/>
+            <text x="15" y="385" font-family="Georgia,serif" font-size="9" fill="rgba(248,244,237,0.3)" font-style="italic">North Coast 500, Scotland</text>
+          </svg>
+        </div>
+        <div class="dest-card-overlay">
+          <span class="dest-tag">NC500</span>
+          <h3>North Coast 500</h3>
+          <p>Scotland's legendary route. Every bend a new reward. Every stop a revelation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how">
+    <div class="how-header fade-up">
+      <div class="section-label" style="justify-content:center;">The Journey</div>
+      <h2>Effortless, from first call<br>to final mile.</h2>
+    </div>
+    <div class="steps">
+      <div class="step fade-up">
+        <div class="step-number">01</div>
+        <h3>Get in Touch</h3>
+        <p>Tell us about your dream trip. Where you want to go, how long you want to explore, what matters most to you. We listen first.</p>
+      </div>
+      <div class="step fade-up">
+        <div class="step-number">02</div>
+        <h3>We Prepare Everything</h3>
+        <p>Your motorhome is fitted, tested, stocked, and ready. Air conditioning, power systems, entertainment, kitchen. Nothing is left to chance.</p>
+      </div>
+      <div class="step fade-up">
+        <div class="step-number">03</div>
+        <h3>Hit the Road</h3>
+        <p>Enjoy complete off-grid luxury, anywhere you choose. No campsite, no hookup, no compromise. The open road belongs to you.</p>
+      </div>
+      <div class="step fade-up">
+        <div class="step-number">04</div>
+        <h3>We're Always Here</h3>
+        <p>Concierge support throughout your journey. If you need anything, we're a call away. You're never on your own out there.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="testimonials-header fade-up">
+      <div class="section-label" style="justify-content:center;">Client Stories</div>
+      <h2>Better than we imagined.</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card fade-up">
+        <div class="testi-stars">★★★★★</div>
+        <blockquote>"We honestly didn't know what to expect. What we got was better than most hotel rooms we've stayed in. Waking up on the shores of Loch Ness with a proper coffee from a real kettle and the heating already on. That's BlueFix."</blockquote>
+        <div class="testi-name">Sarah & James T.</div>
+        <div class="testi-context">First-time motorhome clients, Scottish Highlands</div>
+      </div>
+      <div class="testi-card fade-up">
+        <div class="testi-stars">★★★★★</div>
+        <blockquote>"We've done the NC500 twice now with BlueFix. The prep they do is extraordinary. Everything was charged, running, stocked. The children slept brilliantly and we watched films in the evening with no signal worries whatsoever. Total freedom."</blockquote>
+        <div class="testi-name">The Marchetti Family</div>
+        <div class="testi-context">Returning clients, North Coast 500</div>
+      </div>
+      <div class="testi-card fade-up">
+        <div class="testi-stars">★★★★★</div>
+        <blockquote>"My partner and I celebrated our anniversary on the Pembrokeshire coast. Not a campsite in sight. Just a clifftop, a sunset, and a motorhome that felt genuinely luxurious. BlueFix made something we'd only dreamed about completely real."</blockquote>
+        <div class="testi-name">Oliver P.</div>
+        <div class="testi-context">Anniversary celebration, Pembrokeshire Coast</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BLOCK -->
+  <section class="cta-block fade-up">
+    <div class="section-label" style="justify-content:center;">Ready to Escape?</div>
+    <h2>Your next adventure starts<br>with a conversation.</h2>
+    <p>Whether you're planning a weekend escape or a two-week tour, we'll tailor every detail to you.</p>
+    <div class="cta-buttons">
+      <a href="#" class="btn-primary" onclick="showPage('contact')">Enquire Now</a>
+      <a href="tel:+441234567890" class="btn-ghost" style="border-color:rgba(248,244,237,0.4)">Call Us</a>
+    </div>
+    <div class="cta-contact">
+      <a href="tel:+441234567890">+44 (0)1234 567 890</a>
+      &nbsp;&nbsp;·&nbsp;&nbsp;
+      <a href="mailto:hello@bluefix-concierge.co.uk">hello@bluefix-concierge.co.uk</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo-main" style="font-family:'Cormorant Garamond',serif;font-size:1.4rem;letter-spacing:0.08em;">BlueFix Concierge</div>
+        <div class="nav-logo-sub" style="font-size:0.6rem;letter-spacing:0.25em;color:var(--gold);text-transform:uppercase;margin-top:4px;">Luxury Motorhome</div>
+        <p>Transforming motorhomes into fully self-sufficient luxury retreats. Off-grid freedom, anywhere in the UK.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#" onclick="showPage('experience')">The Experience</a></li>
+          <li><a href="#" onclick="showPage('included')">What's Included</a></li>
+          <li><a href="#" onclick="showPage('destinations')">Destinations</a></li>
+          <li><a href="#" onclick="showPage('how')">How It Works</a></li>
+          <li><a href="#" onclick="showPage('about')">About Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Destinations</h4>
+        <ul>
+          <li><a href="#" onclick="showPage('destinations')">Scottish Highlands</a></li>
+          <li><a href="#" onclick="showPage('destinations')">Lake District</a></li>
+          <li><a href="#" onclick="showPage('destinations')">Pembrokeshire</a></li>
+          <li><a href="#" onclick="showPage('destinations')">North Coast 500</a></li>
+          <li><a href="#" onclick="showPage('destinations')">Cotswolds</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get in Touch</h4>
+        <ul>
+          <li><a href="tel:+441234567890">+44 (0)1234 567 890</a></li>
+          <li><a href="mailto:hello@bluefix-concierge.co.uk">hello@bluefix-concierge.co.uk</a></li>
+          <li><a href="#" onclick="showPage('contact')">Enquiry Form</a></li>
+        </ul>
+        <div style="margin-top:1.2rem;font-size:0.78rem;color:var(--text-light);">UK-Wide Service</div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 BlueFix Concierge. All rights reserved.</p>
+      <p>Luxury Off-Grid Motorhome Concierge · United Kingdom</p>
+    </div>
+  </footer>
+
+</div><!-- end page-home -->
+
+
+<!-- ══════════════════════════════════════ -->
+<!-- EXPERIENCE PAGE                        -->
+<!-- ══════════════════════════════════════ -->
+<div class="page" id="page-experience">
+  <div class="page-hero" style="padding-top:74px;">
+    <div class="page-hero-bg">
+      <svg width="100%" height="100%" viewBox="0 0 1400 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="expSky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#0d1a0f"/>
+            <stop offset="100%" stop-color="#1a2d1c"/>
+          </linearGradient>
+        </defs>
+        <rect width="1400" height="450" fill="url(#expSky)"/>
+        <polygon points="0,350 200,200 400,300 600,150 800,250 1000,120 1200,220 1400,150 1400,450 0,450" fill="#1a2015" opacity="0.8"/>
+        <rect x="0" y="380" width="1400" height="70" fill="#1a1c1e"/>
+        <linearGradient id="expOverlay" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#0f1412" stop-opacity="0.85"/>
+          <stop offset="100%" stop-color="#0f1412" stop-opacity="0.3"/>
+        </linearGradient>
+        <rect width="1400" height="450" fill="url(#expOverlay)"/>
+      </svg>
+    </div>
+    <div class="page-hero-content">
+      <div class="subtitle">The Experience</div>
+      <h1>A hotel room<br><em class="italic gold">on your terms.</em></h1>
+    </div>
+  </div>
+
+  <section style="background:var(--charcoal-mid);">
+    <div class="section-label">What We Deliver</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;" class="about-grid-resp">
+      <div>
+        <h2 style="margin-bottom:1.5rem;">This isn't motorhoming.<br>This is something else entirely.</h2>
+        <div class="divider"></div>
+        <p style="color:var(--text-light);line-height:1.9;margin-bottom:1.2rem;">The traditional motorhome experience involves searching for campsites, queuing for electrical hookup points, and making peace with the limitations of life on the road. That's not the BlueFix Concierge experience.</p>
+        <p style="color:var(--text-light);line-height:1.9;margin-bottom:1.2rem;">We transform your motorhome into a fully self-contained luxury retreat. Air conditioning that runs independently. An electric kitchen that needs nothing from a campsite. A power system designed to give you days of total off-grid freedom. And entertainment that works wherever you park up.</p>
+        <p style="color:var(--text-light);line-height:1.9;">The result is a completely different kind of travel. The freedom of the open road, without a single compromise on comfort. The ability to park on a Scottish loch shore, a Welsh clifftop, or a quiet Cotswolds lane, and wake up the next morning to a perfect cup of coffee and a view that no hotel can match.</p>
+        <div style="font-family:'Cormorant Garamond',serif;font-size:clamp(1.1rem,1.8vw,1.35rem);font-style:italic;color:var(--gold-pale);border-left:2px solid var(--gold);padding-left:1.5rem;margin:2rem 0;line-height:1.6;">"No searching for campsites. No fighting over hookup points. No compromise."</div>
+        <p style="color:var(--text-light);line-height:1.9;">We handle the technical side entirely. The preparation, the fitting, the testing. Before your trip begins, everything is checked and ready. During your journey, our concierge team is always available. When you return, we handle everything again. Your only job is to enjoy the extraordinary.</p>
+      </div>
+      <div>
+        <div style="background:var(--charcoal);padding:2.5rem;border:1px solid rgba(201,168,76,0.12);margin-bottom:2rem;">
+          <div class="section-label" style="margin-bottom:1rem;">The Contrast</div>
+          <div style="display:flex;flex-direction:column;gap:1rem;">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+              <div style="padding:1.2rem;background:rgba(255,255,255,0.03);">
+                <div style="font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--text-light);margin-bottom:0.8rem;">Traditional Motorhoming</div>
+                <ul style="list-style:none;font-size:0.85rem;color:var(--text-light);display:flex;flex-direction:column;gap:0.5rem;">
+                  <li>✗ Campsite dependent</li>
+                  <li>✗ Hookup required</li>
+                  <li>✗ Limited freedom</li>
+                  <li>✗ Compromise on comfort</li>
+                  <li>✗ Self-managed logistics</li>
+                </ul>
+              </div>
+              <div style="padding:1.2rem;background:rgba(201,168,76,0.06);border:1px solid rgba(201,168,76,0.15);">
+                <div style="font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:0.8rem;">BlueFix Concierge</div>
+                <ul style="list-style:none;font-size:0.85rem;color:var(--cream);display:flex;flex-direction:column;gap:0.5rem;">
+                  <li style="color:var(--gold);">✓ Fully off-grid</li>
+                  <li style="color:var(--gold);">✓ No hookup needed</li>
+                  <li style="color:var(--gold);">✓ Go anywhere</li>
+                  <li style="color:var(--gold);">✓ Hotel-level comfort</li>
+                  <li style="color:var(--gold);">✓ Fully managed</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div style="background:var(--charcoal);padding:2.5rem;border:1px solid rgba(201,168,76,0.12);">
+          <div class="section-label" style="margin-bottom:1rem;">Who It's For</div>
+          <p style="color:var(--text-light);font-size:0.9rem;line-height:1.85;margin-bottom:1rem;">BlueFix Concierge is for those who want the freedom of the road but refuse to sacrifice comfort to get it. Couples celebrating a milestone. Families who want a genuinely memorable adventure. Individuals who want to explore the UK on their own terms, in their own time, with nothing but luxury around them.</p>
+          <p style="color:var(--text-light);font-size:0.9rem;line-height:1.85;">If you've ever imagined waking up at the edge of the world with everything you need right there beside you, this is for you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-block">
+    <h2>Ready to experience it for yourself?</h2>
+    <p>A single conversation is all it takes to start planning something extraordinary.</p>
+    <div class="cta-buttons">
+      <a href="#" class="btn-primary" onclick="showPage('contact')">Enquire Now</a>
+      <a href="#" class="btn-ghost" onclick="showPage('included')" style="border-color:rgba(248,244,237,0.4)">See What's Included</a>
+    </div>
+  </section>
+</div>
+
+
+<!-- ══════════════════════════════════════ -->
+<!-- WHAT'S INCLUDED PAGE                  -->
+<!-- ══════════════════════════════════════ -->
+<div class="page" id="page-included">
+  <div class="page-hero" style="padding-top:74px;">
+    <div class="page-hero-bg">
+      <svg width="100%" height="100%" viewBox="0 0 1400 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <rect width="1400" height="450" fill="#1a2015"/>
+        <polygon points="0,320 300,160 600,250 900,100 1200,200 1400,120 1400,450 0,450" fill="#152010"/>
+        <linearGradient id="incOverlay" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#0f1412" stop-opacity="0.85"/><stop offset="100%" stop-color="#0f1412" stop-opacity="0.3"/></linearGradient>
+        <rect width="1400" height="450" fill="url(#incOverlay)"/>
+      </svg>
+    </div>
+    <div class="page-hero-content">
+      <div class="subtitle">What's Included</div>
+      <h1>The full suite.<br><em class="italic gold">Uncompromised.</em></h1>
+    </div>
+  </div>
+
+  <section style="background:var(--charcoal-mid);">
+    <div class="included-intro fade-up">
+      <div class="section-label" style="justify-content:center;">The Amenities</div>
+      <h2>Not a feature list.<br>A luxury experience.</h2>
+      <div class="divider" style="margin:2rem auto;"></div>
+      <p style="color:var(--text-light);line-height:1.9;">Every element of the BlueFix Concierge service is curated with the same intention: to ensure your motorhome functions not as a vehicle with basic facilities, but as a genuine luxury retreat that happens to go wherever you do.</p>
+    </div>
+    <div class="included-features">
+      <div class="feature-block fade-up">
+        <h3>Climate Control</h3>
+        <p>Full air conditioning fitted and integrated into your motorhome's power system. Warm in the depths of a Scottish November. Cool during a Pembrokeshire July. Your comfort is never dependent on what the British weather decides to do. Independently powered, so no campsite hookup is required, ever.</p>
+        <div class="feature-detail">Independent power · All seasons · UK-wide</div>
+      </div>
+      <div class="feature-block fade-up">
+        <h3>Gourmet Kitchen</h3>
+        <p>Electric cooking throughout. A proper hob, a kettle that works, and all the kitchen essentials you'd expect from a well-appointed apartment. No gas cylinders to worry about. No refilling on the road. Just the convenience of a well-equipped kitchen, ready the moment you arrive at your destination.</p>
+        <div class="feature-detail">Electric induction · Kettle · No gas required</div>
+      </div>
+      <div class="feature-block fade-up">
+        <h3>Entertainment System</h3>
+        <p>A quality TV and a stereo system built for evenings when you want to be anywhere but in front of a screen. Film nights on quiet loch shores. Music that fills the air while you watch the sun set over the Highlands. Entertainment that complements the landscape rather than competing with it.</p>
+        <div class="feature-detail">TV · Stereo · Off-grid capable</div>
+      </div>
+      <div class="feature-block fade-up">
+        <h3>Off-Grid Power System</h3>
+        <p>The technical heart of the BlueFix experience. An advanced power management system that keeps everything running independently — air conditioning, cooking, entertainment, lighting. Carefully specified and installed for days of genuine off-grid use. No campsite. No hookup. No compromise on power.</p>
+        <div class="feature-detail">Multi-day capacity · Intelligent management · Silent operation</div>
+      </div>
+      <div class="feature-block fade-up">
+        <h3>Concierge Preparation</h3>
+        <p>Before you leave, we prepare everything. Systems are tested and running. Storage is organised. Consumables are stocked if required. Your route can be discussed and planned in advance. We do the technical work so that when you collect the keys, everything is ready to go.</p>
+        <div class="feature-detail">Full pre-trip inspection · Route consultation · Handover briefing</div>
+      </div>
+      <div class="feature-block fade-up">
+        <h3>On-Trip Support</h3>
+        <p>Our concierge team is available throughout your journey. A call or message away if you ever need anything. Questions about systems, advice on locations, practical help if something unexpected arises. You're never on your own out there, however remote the road becomes.</p>
+        <div class="feature-detail">UK-wide coverage · Phone and message support · Trip-long availability</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-block">
+    <h2>Ready to experience every detail?</h2>
+    <p>Get in touch and we'll walk you through everything personally.</p>
+    <div class="cta-buttons">
+      <a href="#" class="btn-primary" onclick="showPage('contact')">Enquire Now</a>
+    </div>
+  </section>
+</div>
+
+
+<!-- ══════════════════════════════════════ -->
+<!-- DESTINATIONS PAGE                     -->
+<!-- ══════════════════════════════════════ -->
+<div class="page" id="page-destinations">
+  <div class="page-hero" style="padding-top:74px;">
+    <div class="page-hero-bg">
+      <svg width="100%" height="100%" viewBox="0 0 1400 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <rect width="1400" height="450" fill="#1a2d1c"/>
+        <polygon points="0,300 200,150 500,240 700,80 1000,180 1200,90 1400,160 1400,450 0,450" fill="#152015"/>
+        <linearGradient id="destOverlay" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#0f1412" stop-opacity="0.85"/><stop offset="100%" stop-color="#0f1412" stop-opacity="0.3"/></linearGradient>
+        <rect width="1400" height="450" fill="url(#destOverlay)"/>
+      </svg>
+    </div>
+    <div class="page-hero-content">
+      <div class="subtitle">Inspiration</div>
+      <h1>Where will you<br><em class="italic gold">wake up tomorrow?</em></h1>
+    </div>
+  </div>
+
+  <section style="background:var(--charcoal-mid);">
+    <div class="section-label">UK Destinations</div>
+    <p style="color:var(--text-light);max-width:600px;margin-bottom:3rem;line-height:1.9;">The beauty of true off-grid freedom is that the destination is entirely your decision. Here are some of the roads, coastlines, and landscapes our clients love most. Each one extraordinary. Each one made more so when your retreat is already waiting for you.</p>
+
+    <div class="dest-full-grid">
+      <div class="dest-full-card fade-up">
+        <svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
+          <defs>
+            <linearGradient id="h2Sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#0d1a0f"/>
+              <stop offset="100%" stop-color="#1e3028"/>
+            </linearGradient>
+          </defs>
+          <rect width="600" height="340" fill="url(#h2Sky)"/>
+          <polygon points="0,260 150,120 300,200 450,80 600,160 600,340 0,340" fill="#1a2820" opacity="0.9"/>
+          <ellipse cx="300" cy="270" rx="280" ry="45" fill="#1a2d25" opacity="0.7"/>
+          <rect x="0" y="290" width="600" height="50" fill="#1a1c1e"/>
+          <text x="20" y="325" font-family="Georgia,serif" font-size="11" fill="rgba(248,244,237,0.3)" font-style="italic">Scottish Highlands — golden hour on the loch shore</text>
+        </svg>
+        <div class="dest-full-info">
+          <span class="dest-tag">Scotland</span>
+          <h3>Scottish Highlands</h3>
+          <p>Vast, silent, and utterly magnificent. The Highlands offer a solitude that feels like the rest of the world simply ceased to exist. Loch shores, ancient glens, and skies that go on forever. Park wherever moves you. Stay as long as you choose.</p>
+        </div>
+      </div>
+
+      <div class="dest-full-card fade-up">
+        <svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
+          <rect width="600" height="340" fill="#1a1e2a"/>
+          <polygon points="0,260 120,150 260,210 400,130 550,190 600,160 600,340 0,340" fill="#1e2830"/>
+          <ellipse cx="300" cy="270" rx="250" ry="40" fill="#1a2535" opacity="0.8"/>
+          <rect x="0" y="290" width="600" height="50" fill="#1a1e28"/>
+          <text x="20" y="325" font-family="Georgia,serif" font-size="11" fill="rgba(248,244,237,0.3)" font-style="italic">Lake District — still water at dusk</text>
+        </svg>
+        <div class="dest-full-info">
+          <span class="dest-tag">Cumbria</span>
+          <h3>Lake District</h3>
+          <p>England's finest landscape. Still water, dramatic fells, and a peace that the National Park protects fiercely. Wake up to mist on Ullswater. Spend an evening watching the light change over Windermere. There is nowhere quite like it.</p>
+        </div>
+      </div>
+
+      <div class="dest-full-card fade-up">
+        <svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
+          <rect width="600" height="340" fill="#0f1a1a"/>
+          <path d="M0,180 Q150,140 300,160 Q450,180 600,150 L600,240 Q450,220 300,230 Q150,240 0,220 Z" fill="#152520"/>
+          <path d="M0,160 Q100,120 200,140 Q320,155 400,135 Q500,115 600,130 L600,180 Q500,165 400,175 Q320,180 200,170 Q100,180 0,180 Z" fill="#1e3028"/>
+          <rect x="0" y="250" width="600" height="90" fill="#0f1e28"/>
+          <text x="20" y="325" font-family="Georgia,serif" font-size="11" fill="rgba(248,244,237,0.3)" font-style="italic">Pembrokeshire Coast — clifftop at sunset</text>
+        </svg>
+        <div class="dest-full-info">
+          <span class="dest-tag">Wales</span>
+          <h3>Pembrokeshire Coast</h3>
+          <p>The most dramatic coastline in Wales. Towering cliffs, hidden coves, and a National Park that makes it all feel beautifully untouched. Park above the sea. Fall asleep to the sound of the Atlantic. Wake to a horizon with nothing between you and Ireland.</p>
+        </div>
+      </div>
+
+      <div class="dest-full-card fade-up">
+        <svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
+          <rect width="600" height="340" fill="#1a1020"/>
+          <path d="M0,80 Q150,50 300,70 Q450,90 600,60 L600,130 Q450,155 300,135 Q150,115 0,130 Z" fill="rgba(40,120,80,0.12)"/>
+          <polygon points="0,240 150,140 300,200 450,120 600,180 600,340 0,340" fill="#1e1e28"/>
+          <rect x="0" y="295" width="600" height="45" fill="#1a1c1e"/>
+          <text x="20" y="325" font-family="Georgia,serif" font-size="11" fill="rgba(248,244,237,0.3)" font-style="italic">North Coast 500 — late evening, northern Scotland</text>
+        </svg>
+        <div class="dest-full-info">
+          <span class="dest-tag">NC500</span>
+          <h3>North Coast 500</h3>
+          <p>Scotland's answer to Route 66. Five hundred miles of the most spectacular road scenery in Britain, from Inverness through Torridon, Cape Wrath, and back. Every bend reveals something extraordinary. There is no finer road trip in the country.</p>
+        </div>
+      </div>
+
+      <div class="dest-full-card fade-up">
+        <svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
+          <rect width="600" height="340" fill="#1e1a10"/>
+          <path d="M0,200 Q100,170 200,185 Q350,200 500,175 Q550,168 600,175 L600,280 Q550,270 500,275 Q350,285 200,270 Q100,265 0,275 Z" fill="#2a2518"/>
+          <rect x="0" y="270" width="600" height="70" fill="#1a1810"/>
+          <path d="M0,175 Q150,155 300,165 Q450,175 600,155 L600,200 Q450,215 300,205 Q150,215 0,200 Z" fill="#2d2820"/>
+          <text x="20" y="325" font-family="Georgia,serif" font-size="11" fill="rgba(248,244,237,0.3)" font-style="italic">The Cotswolds — golden hour across rolling hills</text>
+        </svg>
+        <div class="dest-full-info">
+          <span class="dest-tag">England</span>
+          <h3>The Cotswolds</h3>
+          <p>Rolling hills, honey-stone villages, and an England that feels entirely preserved from another era. Quieter than people expect, and far more beautiful. A perfect choice for a first off-grid weekend, or a long autumn escape.</p>
+        </div>
+      </div>
+
+      <div class="dest-full-card fade-up">
+        <svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
+          <rect width="600" height="340" fill="#0f1a1e"/>
+          <path d="M0,190 Q100,150 200,170 Q350,195 500,160 Q550,150 600,155 L600,260 Q550,250 500,255 Q350,270 200,250 Q100,240 0,255 Z" fill="#152028"/>
+          <rect x="0" y="265" width="600" height="75" fill="#0f1820"/>
+          <path d="M0,165 Q150,130 300,150 Q450,165 600,140 L600,190 Q450,205 300,190 Q150,200 0,190 Z" fill="#1a2830"/>
+          <text x="20" y="325" font-family="Georgia,serif" font-size="11" fill="rgba(248,244,237,0.3)" font-style="italic">Northumberland Coast — dunes at dawn</text>
+        </svg>
+        <div class="dest-full-info">
+          <span class="dest-tag">England</span>
+          <h3>Northumberland Coast</h3>
+          <p>England's best-kept secret. Miles of empty beach, a Dark Sky designation that makes the night extraordinary, and a coast that feels nothing like the rest of England. Lindisfarne, Bamburgh, and Dunstanburgh — all waiting.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-block">
+    <h2>Somewhere is calling you.</h2>
+    <p>Tell us where you want to go, and we'll make sure you're ready for it.</p>
+    <div class="cta-buttons">
+      <a href="#" class="btn-primary" onclick="showPage('contact')">Enquire Now</a>
+    </div>
+  </section>
+</div>
+
+
+<!-- ══════════════════════════════════════ -->
+<!-- HOW IT WORKS PAGE                     -->
+<!-- ══════════════════════════════════════ -->
+<div class="page" id="page-how">
+  <div class="page-hero" style="padding-top:74px;">
+    <div class="page-hero-bg">
+      <svg width="100%" height="100%" viewBox="0 0 1400 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <rect width="1400" height="450" fill="#1a1c1e"/>
+        <polygon points="0,350 300,200 600,300 900,150 1200,250 1400,180 1400,450 0,450" fill="#252729"/>
+        <linearGradient id="howOverlay" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#0f1412" stop-opacity="0.85"/><stop offset="100%" stop-color="#0f1412" stop-opacity="0.3"/></linearGradient>
+        <rect width="1400" height="450" fill="url(#howOverlay)"/>
+      </svg>
+    </div>
+    <div class="page-hero-content">
+      <div class="subtitle">How It Works</div>
+      <h1>From first call<br><em class="italic gold">to open road.</em></h1>
+    </div>
+  </div>
+
+  <section style="background:var(--charcoal-mid);">
+    <div class="section-label">The Client Journey</div>
+    <p style="color:var(--text-light);max-width:600px;margin-bottom:4rem;line-height:1.9;">The BlueFix Concierge process is designed around one principle: by the time you hit the road, there should be nothing to think about except where you're going. Here's how we make that happen.</p>
+
+    <div class="how-full">
+      <div class="step-full fade-up">
+        <div class="step-full-number">01</div>
+        <div class="step-full-content">
+          <h3>Enquiry and Consultation</h3>
+          <p>Everything begins with a conversation. Get in touch by phone or through our enquiry form and tell us about the trip you have in mind. Where you want to go, when, for how long, and what matters most to you. There's no standard template here. Every client's journey is different, and we take the time to understand exactly what you're looking for before we plan a single thing.</p>
+        </div>
+      </div>
+      <div class="step-full fade-up">
+        <div class="step-full-number">02</div>
+        <div class="step-full-content">
+          <h3>Planning and Preparation</h3>
+          <p>Once we understand what you need, we get to work. Your motorhome is assessed, prepared, and fitted with everything required for the off-grid luxury experience. Air conditioning systems are installed or checked. Power management is set up and tested. The kitchen is stocked and ready. Entertainment systems are configured. Every element of the specification is reviewed and confirmed before we hand over the keys. Nothing goes unverified.</p>
+        </div>
+      </div>
+      <div class="step-full fade-up">
+        <div class="step-full-number">03</div>
+        <div class="step-full-content">
+          <h3>Handover</h3>
+          <p>We walk you through everything personally. Not a rushed handover, but a thorough and relaxed briefing so you understand how every system works and feel completely confident before you set off. Any questions are answered. Any adjustments are made. You leave knowing exactly what you have and how to use it.</p>
+        </div>
+      </div>
+      <div class="step-full fade-up">
+        <div class="step-full-number">04</div>
+        <div class="step-full-content">
+          <h3>On the Road</h3>
+          <p>This is where the BlueFix experience truly begins. You have everything you need, entirely under your control. Park where you choose. Stay as long as you want. The freedom is real and total. No compromises on comfort, no anxiety about power or facilities, no reliance on infrastructure that may or may not be where you need it.</p>
+        </div>
+      </div>
+      <div class="step-full fade-up">
+        <div class="step-full-number">05</div>
+        <div class="step-full-content">
+          <h3>Concierge Support Throughout</h3>
+          <p>Our team is available throughout your trip. Whether you have a technical question, want a recommendation for somewhere extraordinary to park up, or simply want peace of mind, we're reachable by phone or message. You're never alone on the road, however remote it becomes.</p>
+        </div>
+      </div>
+      <div class="step-full fade-up">
+        <div class="step-full-number">06</div>
+        <div class="step-full-content">
+          <h3>Return and Debrief</h3>
+          <p>When your trip is complete, we handle everything on return. The motorhome is checked, cleaned, and prepared for its next adventure. And we'd love to hear about yours. Every trip gives us insight that helps us make the next one even better.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-block">
+    <h2>Ready to begin?</h2>
+    <p>The first step is simply getting in touch.</p>
+    <div class="cta-buttons">
+      <a href="#" class="btn-primary" onclick="showPage('contact')">Enquire Now</a>
+      <a href="tel:+441234567890" class="btn-ghost" style="border-color:rgba(248,244,237,0.4)">Call Us Directly</a>
+    </div>
+  </section>
+</div>
+
+
+<!-- ══════════════════════════════════════ -->
+<!-- ABOUT PAGE                            -->
+<!-- ══════════════════════════════════════ -->
+<div class="page" id="page-about">
+  <div class="page-hero" style="padding-top:74px;">
+    <div class="page-hero-bg">
+      <svg width="100%" height="100%" viewBox="0 0 1400 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <rect width="1400" height="450" fill="#2d3d2f"/>
+        <polygon points="0,320 250,180 500,260 750,120 1000,220 1200,140 1400,200 1400,450 0,450" fill="#1e2d20"/>
+        <linearGradient id="aboutOverlay" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#0f1412" stop-opacity="0.85"/><stop offset="100%" stop-color="#0f1412" stop-opacity="0.3"/></linearGradient>
+        <rect width="1400" height="450" fill="url(#aboutOverlay)"/>
+      </svg>
+    </div>
+    <div class="page-hero-content">
+      <div class="subtitle">About Us</div>
+      <h1>Built on a belief in<br><em class="italic gold">genuine freedom.</em></h1>
+    </div>
+  </div>
+
+  <section style="background:var(--charcoal-mid);">
+    <div class="about-grid">
+      <div>
+        <div class="section-label">Our Story</div>
+        <h2 style="margin-bottom:1.5rem;">BlueFix Concierge</h2>
+        <div class="divider"></div>
+        <p style="color:var(--text-light);line-height:1.9;margin-bottom:1.2rem;">BlueFix Concierge was born out of a straightforward frustration: motorhomes, for all their potential, consistently failed to deliver the freedom they promised. Too dependent on campsites. Too limited by the need for hookups. Too compromised to truly call luxurious.</p>
+        <p style="color:var(--text-light);line-height:1.9;margin-bottom:1.2rem;">We set out to change that. Drawing on deep technical expertise in vehicle electrics and power systems, and an uncompromising approach to the client experience, we built a service that takes a motorhome and transforms it into what it always should have been: a genuine luxury retreat, capable of going anywhere and staying anywhere, in complete comfort.</p>
+        <p style="color:var(--text-light);line-height:1.9;margin-bottom:1.2rem;">The response from our first clients told us everything we needed to know. People who had never considered motorhoming as a luxury option were booking their second trip before the first one was over. Couples were exploring parts of the UK they'd only ever dreamed about. Families were having experiences that hotels simply couldn't offer.</p>
+        <p style="color:var(--text-light);line-height:1.9;">That reaction drives everything we do. The attention to preparation. The quality of the support. The honesty of the conversation from the very first call. We're not selling a product. We're delivering an experience. And we hold ourselves to that every single time.</p>
+      </div>
+      <div>
+        <div class="about-values">
+          <div class="value-item">
+            <div class="value-number">01</div>
+            <div>
+              <h4>No Compromise</h4>
+              <p>Every element of the service is held to the same standard. Technical quality, client care, and the final experience on the road. There are no acceptable shortcuts.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-number">02</div>
+            <div>
+              <h4>Genuine Freedom</h4>
+              <p>Off-grid means off-grid. Not "mostly independent with a campsite nearby." We build systems that give you real freedom to go where no hookup exists.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-number">03</div>
+            <div>
+              <h4>Personal Service</h4>
+              <p>No call centres. No automated replies. Every client speaks to someone who knows their trip and cares about how it goes. That's what concierge actually means.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-number">04</div>
+            <div>
+              <h4>UK-Wide Commitment</h4>
+              <p>We cover the whole of the United Kingdom. From the Shetland Islands to the Lizard Peninsula. If there's a road, we'll make sure you're ready for what's at the end of it.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-block">
+    <h2>Come and talk to us.</h2>
+    <p>We'd love to hear about the trip you have in mind.</p>
+    <div class="cta-buttons">
+      <a href="#" class="btn-primary" onclick="showPage('contact')">Enquire Now</a>
+      <a href="tel:+441234567890" class="btn-ghost" style="border-color:rgba(248,244,237,0.4)">Call Us</a>
+    </div>
+    <div class="cta-contact" style="margin-top:1.5rem;">
+      <a href="tel:+441234567890">+44 (0)1234 567 890</a>
+      &nbsp;&nbsp;·&nbsp;&nbsp;
+      <a href="mailto:hello@bluefix-concierge.co.uk">hello@bluefix-concierge.co.uk</a>
+    </div>
+  </section>
+</div>
+
+
+<!-- ══════════════════════════════════════ -->
+<!-- CONTACT PAGE                          -->
+<!-- ══════════════════════════════════════ -->
+<div class="page" id="page-contact">
+  <div class="page-hero" style="padding-top:74px;">
+    <div class="page-hero-bg">
+      <svg width="100%" height="100%" viewBox="0 0 1400 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <rect width="1400" height="450" fill="#2a201a"/>
+        <polygon points="0,300 200,180 450,250 700,130 950,220 1200,140 1400,200 1400,450 0,450" fill="#1e1810"/>
+        <linearGradient id="ctaOverlay" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#0f1008" stop-opacity="0.85"/><stop offset="100%" stop-color="#0f1008" stop-opacity="0.3"/></linearGradient>
+        <rect width="1400" height="450" fill="url(#ctaOverlay)"/>
+      </svg>
+    </div>
+    <div class="page-hero-content">
+      <div class="subtitle">Contact / Enquire</div>
+      <h1>Your adventure<br><em class="italic gold">starts here.</em></h1>
+    </div>
+  </div>
+
+  <section class="contact-section">
+    <div class="contact-info fade-up">
+      <div class="section-label">Get in Touch</div>
+      <h2>Let's talk about<br>your next trip.</h2>
+      <div class="divider"></div>
+      <p>Whether you have a clear idea or just a feeling that you want something extraordinary, we'd love to hear from you. A single conversation is usually enough to set everything in motion.</p>
+
+      <div class="contact-detail">
+        <div class="contact-detail-item">
+          <svg class="contact-detail-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V17a2 2 0 01-2 2h-1C9.716 19 3 12.284 3 4V3z"/>
+          </svg>
+          <div>
+            <strong>Telephone</strong>
+            <span><a href="tel:+441234567890" style="color:var(--cream);text-decoration:none;">+44 (0)1234 567 890</a></span>
+          </div>
+        </div>
+        <div class="contact-detail-item">
+          <svg class="contact-detail-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+            <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+          </svg>
+          <div>
+            <strong>Email</strong>
+            <span><a href="mailto:hello@bluefix-concierge.co.uk" style="color:var(--cream);text-decoration:none;">hello@bluefix-concierge.co.uk</a></span>
+          </div>
+        </div>
+        <div class="contact-detail-item">
+          <svg class="contact-detail-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+            <path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+          </svg>
+          <div>
+            <strong>Service Area</strong>
+            <span>UK-Wide</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="background:var(--charcoal);padding:1.8rem;border:1px solid rgba(201,168,76,0.12);">
+        <div style="font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:0.8rem;">Response Time</div>
+        <p style="color:var(--text-light);font-size:0.88rem;line-height:1.75;margin:0;">We aim to respond to all enquiries within four working hours. For urgent matters, calling us directly is always the fastest route.</p>
+      </div>
+    </div>
+
+    <div class="fade-up">
+      <div class="enquiry-form">
+        <div class="section-label" style="margin-bottom:1.5rem;">Enquiry Form</div>
+        <div id="formContent">
+          <div class="form-group">
+            <label for="fname">Your Name</label>
+            <input type="text" id="fname" placeholder="Your full name">
+          </div>
+          <div class="form-group">
+            <label for="femail">Email Address</label>
+            <input type="email" id="femail" placeholder="your@email.com">
+          </div>
+          <div class="form-group">
+            <label for="ftype">Trip Type</label>
+            <select id="ftype">
+              <option value="" disabled selected>Select a trip type...</option>
+              <option>Weekend Escape</option>
+              <option>Week-long Tour</option>
+              <option>Extended Adventure</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="fmessage">Your Message</label>
+            <textarea id="fmessage" placeholder="Tell us about your dream trip — where you'd like to go, when, and anything else that's important to you..."></textarea>
+          </div>
+          <button class="form-submit" onclick="submitForm()">Send Enquiry</button>
+        </div>
+        <div class="form-success" id="formSuccess">
+          <svg style="width:48px;height:48px;color:var(--gold);margin:0 auto 1rem;" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="24" cy="24" r="20"/>
+            <path d="M15 24 L22 31 L33 17"/>
+          </svg>
+          <h3>Thank you for getting in touch.</h3>
+          <p>We'll be in contact within four working hours. We look forward to talking about your trip.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+<!-- ─── SCRIPTS ─── -->
+<script>
+  // Page navigation
+  function showPage(id) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById('page-' + id).classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    observeFades();
+  }
+
+  // Nav scroll
+  window.addEventListener('scroll', () => {
+    document.getElementById('mainNav').classList.toggle('scrolled', window.scrollY > 50);
+  });
+
+  // Mobile nav
+  function toggleMobileNav() {
+    document.getElementById('mobileNav').classList.toggle('open');
+  }
+
+  // Form
+  function submitForm() {
+    const name = document.getElementById('fname').value.trim();
+    const email = document.getElementById('femail').value.trim();
+    const msg = document.getElementById('fmessage').value.trim();
+    if (!name || !email || !msg) {
+      alert('Please fill in your name, email, and message before sending.');
+      return;
+    }
+    document.getElementById('formContent').style.display = 'none';
+    document.getElementById('formSuccess').classList.add('show');
+  }
+
+  // Fade up observer
+  function observeFades() {
+    const els = document.querySelectorAll('.fade-up');
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) {
+          setTimeout(() => e.target.classList.add('visible'), i * 80);
+        }
+      });
+    }, { threshold: 0.12 });
+    els.forEach(el => { el.classList.remove('visible'); obs.observe(el); });
+  }
+
+  // Init
+  document.addEventListener('DOMContentLoaded', () => {
+    observeFades();
+    // Trigger initial visible items
+    setTimeout(() => {
+      document.querySelectorAll('.hero-content .fade-up, .hero .fade-up').forEach(el => el.classList.add('visible'));
+    }, 200);
+  });
+</script>
+
+</body>
+</html>
